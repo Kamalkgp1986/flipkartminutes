@@ -1,4 +1,7 @@
 mobiles
 laptops
 desktop
-home appliances
+clothes
+
+home appliance
+groccery
